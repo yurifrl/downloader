@@ -1,12 +1,11 @@
 module github.com/yurifrl/donwloader
 
-go 1.21.6
+go 1.25.0
 
 require (
 	github.com/k0kubun/pp/v3 v3.2.0
 	github.com/spf13/cobra v1.8.0
 	github.com/spf13/viper v1.18.2
-	gopkg.in/yaml.v2 v2.4.0
 )
 
 require (
@@ -29,7 +28,7 @@ require (
 	go.uber.org/multierr v1.9.0 // indirect
 	golang.org/x/exp v0.0.0-20230905200255-921286631fa9 // indirect
 	golang.org/x/sys v0.15.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
